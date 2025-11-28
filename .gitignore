@@ -1,0 +1,14 @@
+# Compiled
+/target
+/data
+
+# IDE and code editor
+.vscode
+.idea
+postgrestools.jsonc
+
+# OS generated files
+.DS_Store
+
+# Secret
+.env
